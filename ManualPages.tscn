@@ -1,0 +1,195 @@
+[gd_scene format=3 uid="uid://dcayu4288orip"]
+
+[ext_resource type="Script" uid="uid://cxq2112h5mr3s" path="res://Scripts/Manual.gd" id="1_ob1oi"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lyidp"]
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_ob1oi"]
+
+[node name="Control" type="Control" unique_id=397981804]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ob1oi")
+
+[node name="Close" type="Button" parent="." unique_id=1296013125]
+z_index = 1
+layout_mode = 0
+offset_left = 164.0
+offset_top = 597.0
+offset_right = 275.0
+offset_bottom = 638.0
+text = "Close"
+
+[node name="Cover" type="Panel" parent="." unique_id=441911813]
+layout_mode = 0
+offset_left = 283.0
+offset_right = 986.0
+offset_bottom = 640.0
+
+[node name="Label" type="Label" parent="Cover" unique_id=1550433828]
+layout_mode = 0
+offset_left = 171.0
+offset_top = 29.0
+offset_right = 474.0
+offset_bottom = 103.0
+text = "Manual"
+label_settings = SubResource("LabelSettings_lyidp")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ForwardButton" type="Button" parent="." unique_id=810869252]
+layout_mode = 0
+offset_left = 1011.0
+offset_top = 264.00003
+offset_right = 1019.0
+offset_bottom = 272.00003
+scale = Vector2(9.966666, 10.933334)
+
+[node name="BackButton" type="Button" parent="." unique_id=654683487]
+layout_mode = 0
+offset_left = 176.99994
+offset_top = 277.00003
+offset_right = 184.99994
+offset_bottom = 285.00003
+scale = Vector2(9.966666, 10.933334)
+
+[node name="Page1" type="Panel" parent="." unique_id=404263415]
+layout_mode = 0
+offset_left = 279.0
+offset_right = 319.0
+offset_bottom = 40.0
+scale = Vector2(17.858158, 16.073292)
+
+[node name="Label" type="Label" parent="Page1" unique_id=965239723]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+scale = Vector2(0.20419444, 0.1742178)
+text = "Page 1                      Page 2"
+label_settings = SubResource("LabelSettings_ob1oi")
+
+[node name="LineEdit" type="LineEdit" parent="Page1" unique_id=297930573]
+layout_mode = 0
+offset_left = 0.22398725
+offset_top = 6.159286
+offset_right = 68.72398
+offset_bottom = 37.159286
+scale = Vector2(0.23858644, 1.0074968)
+text = "Stuff"
+
+[node name="LineEdit2" type="LineEdit" parent="Page1" unique_id=1305804226]
+layout_mode = 0
+offset_left = 22.286734
+offset_top = 5.8482113
+offset_right = 90.786736
+offset_bottom = 36.848213
+scale = Vector2(0.23858644, 1.0074968)
+text = "Stuff"
+
+[node name="Page2" type="Panel" parent="." unique_id=1996458182]
+layout_mode = 0
+offset_left = 279.0
+offset_right = 319.0
+offset_bottom = 40.0
+scale = Vector2(17.858158, 16.073292)
+
+[node name="Label" type="Label" parent="Page2" unique_id=601790003]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+scale = Vector2(0.20419444, 0.1742178)
+text = "Page 3                      Page 4"
+label_settings = SubResource("LabelSettings_ob1oi")
+
+[node name="LineEdit" type="LineEdit" parent="Page2" unique_id=36910633]
+layout_mode = 0
+offset_left = 0.22398725
+offset_top = 6.159286
+offset_right = 68.72398
+offset_bottom = 37.159286
+scale = Vector2(0.23858644, 1.0074968)
+text = "Stuff"
+
+[node name="LineEdit2" type="LineEdit" parent="Page2" unique_id=1747585015]
+layout_mode = 0
+offset_left = 22.286734
+offset_top = 5.8482113
+offset_right = 90.786736
+offset_bottom = 36.848213
+scale = Vector2(0.23858644, 1.0074968)
+text = "Stuff"
+
+[node name="Page3" type="Panel" parent="." unique_id=746236989]
+layout_mode = 0
+offset_left = 279.0
+offset_right = 319.0
+offset_bottom = 40.0
+scale = Vector2(17.858158, 16.073292)
+
+[node name="Label" type="Label" parent="Page3" unique_id=1474560219]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+scale = Vector2(0.20419444, 0.1742178)
+text = "Page 5                      Page 6"
+label_settings = SubResource("LabelSettings_ob1oi")
+
+[node name="LineEdit" type="LineEdit" parent="Page3" unique_id=1500741509]
+layout_mode = 0
+offset_left = 0.22398725
+offset_top = 6.159286
+offset_right = 68.72398
+offset_bottom = 37.159286
+scale = Vector2(0.23858644, 1.0074968)
+text = "Stuff"
+
+[node name="LineEdit2" type="LineEdit" parent="Page3" unique_id=443733862]
+layout_mode = 0
+offset_left = 22.286734
+offset_top = 5.8482113
+offset_right = 90.786736
+offset_bottom = 36.848213
+scale = Vector2(0.23858644, 1.0074968)
+text = "Stuff"
+
+[node name="Page4" type="Panel" parent="." unique_id=1147234560]
+layout_mode = 0
+offset_left = 279.0
+offset_right = 319.0
+offset_bottom = 40.0
+scale = Vector2(17.858158, 16.073292)
+
+[node name="Label" type="Label" parent="Page4" unique_id=621451275]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+scale = Vector2(0.20419444, 0.1742178)
+text = "Page 7                      Page 8"
+label_settings = SubResource("LabelSettings_ob1oi")
+
+[node name="LineEdit" type="LineEdit" parent="Page4" unique_id=246531478]
+layout_mode = 0
+offset_left = 0.22398725
+offset_top = 6.159286
+offset_right = 68.72398
+offset_bottom = 37.159286
+scale = Vector2(0.23858644, 1.0074968)
+text = "Stuff"
+
+[node name="LineEdit2" type="LineEdit" parent="Page4" unique_id=790304413]
+layout_mode = 0
+offset_left = 22.286734
+offset_top = 5.8482113
+offset_right = 90.786736
+offset_bottom = 36.848213
+scale = Vector2(0.23858644, 1.0074968)
+text = "Stuff"
+
+[connection signal="pressed" from="Close" to="." method="CloseAll"]
+[connection signal="pressed" from="ForwardButton" to="." method="Forward_Pressed"]
+[connection signal="pressed" from="BackButton" to="." method="Back_Pressed"]
